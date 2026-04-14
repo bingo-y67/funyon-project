@@ -1,0 +1,146 @@
+/* Base styles for "mobile first" */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+    color: #222;
+    line-height: 1.5;
+}
+
+header {
+    background-color: #6b1d1d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+header h1 {
+    margin: 0;
+}
+
+header p {
+    margin: 8px 0 0;
+}
+
+nav {
+    background-color: #222;
+}
+
+nav ul {
+    list-style-type: none;
+    /* To remove default styling */
+    margin: 0;
+    padding: 0;
+}
+
+nav li {
+    border-top: 1px solid #444;
+}
+
+nav a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 12px;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+nav a:hover {
+    background-color: #444;
+}
+
+main {
+    padding: 15px;
+}
+
+section {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+section h2 {
+    margin-top: 0;
+}
+
+img {
+    width: 100%;
+    height: auto;
+    display: block;
+    margin-bottom: 10px;
+}
+
+footer {
+    background-color: #6b1d1d;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+/* 500px breakpoint */
+@media (min-width: 500px) {
+    nav li {
+        display: inline-block;
+        width: 49%;
+        border-top: none;
+    }
+
+    nav ul {
+        text-align: center;
+    }
+
+    img {
+        width: 85%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+/* 768px breakpoint */
+@media (min-width: 768px) {
+    section {
+        overflow: hidden;
+    }
+
+    img {
+        float: left;
+        width: 40%;
+        margin-right: 15px;
+        margin-bottom: 10px;
+    }
+
+    section p {
+        font-size: 1.05em;
+    }
+}
+
+/* 1024px breakpoint */
+@media (min-width: 1024px) {
+    nav {
+        position: sticky;
+        top: 0;
+    }
+
+    section {
+        width: 45%;
+        float: left;
+    }
+
+    #story1 {
+        margin-right: 3%;
+    }
+
+    img {
+        float: none;
+        width: 100%;
+        margin-right: 0;
+    }
+
+    footer {
+        clear: both;
+    }
+}
